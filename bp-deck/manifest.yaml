@@ -1,0 +1,45 @@
+name: bp-deck
+version: 1.0.0
+stage_axis:
+  name: stage
+  allowed_values:
+    - concept
+    - pre_seed
+    - seed
+    - series_a
+    - grant_to_startup
+    - strategic_partner
+always_load:
+  - static/core/principles.md
+  - static/core/workflow.md
+  - static/core/slide-structure.md
+  - static/core/output-and-quality.md
+  - static/core/terminology-ledger.md
+stage_arcs:
+  concept: static/stage-arcs/concept.md
+  pre_seed: static/stage-arcs/pre_seed.md
+  seed: static/stage-arcs/seed.md
+  series_a: static/stage-arcs/series_a.md
+  grant_to_startup: static/stage-arcs/grant_to_startup.md
+  strategic_partner: static/stage-arcs/strategic_partner.md
+references:
+  audit_rubric: references/deck-audit-rubric.md
+  investor_questions: references/investor-questions.md
+  biotech_science_bp: references/biotech-and-science-bp.md
+  design_rules: references/design-rules.md
+  market_and_traction: references/market-and-traction.md
+  examples_and_patterns: references/examples-and-patterns.md
+output_priority:
+  when_user_asks_for_slides: pptx
+  secondary_outputs:
+    - slide-by-slide outline
+    - speaker notes
+    - investor question list
+    - QA report
+prohibited:
+  - fabricated traction
+  - fabricated customers
+  - fabricated market data
+  - fabricated financials
+  - fabricated scientific claims
+  - unsupported competitor claims
